@@ -61,19 +61,53 @@ Built a Python tool to analyze Wikipedia's Template:Refideas usage (~29K pages) 
 | News Organization | 2% |
 | Other | 4% |
 
-### Top Domains
-1. punknews.org (47) - music news
-2. allmusic.com (28) - music reviews
-3. thegazette.news (20) - newspaper
-4. articles.mcall.com (18) - Allentown Morning Call
-5. altpress.com (16) - alternative press
+### Top 20 Domains
+| Domain | Count | Description |
+|--------|-------|-------------|
+| punknews.org | 47 | Music/punk rock news |
+| allmusic.com | 28 | Music reviews |
+| thegazette.news | 20 | Newspaper |
+| articles.mcall.com | 18 | Allentown Morning Call |
+| altpress.com | 16 | Alternative press |
+| mmegi.bw | 14 | Botswana newspaper |
+| mtv.com | 11 | Music/entertainment |
+| books.google.co.uk | 10 | Google Books UK |
+| polygon.com | 9 | Gaming news |
+| sundaystandard.info | 9 | Botswana newspaper |
+| ign.com | 8 | Gaming |
+| sportskeeda.com | 8 | Sports |
+| exclaim.ca | 7 | Canadian music |
+| timeextension.com | 7 | Retro gaming |
+| laut.de | 7 | German music |
+| ftbl.com.au | 7 | Australian football |
+| snl24.com | 7 | News |
+| newspapers.com | 6 | Newspaper archives |
+| gamespot.com | 6 | Gaming |
+| kotaku.com | 6 | Gaming |
 
-### Top Article Topics
-1. Culture.Media.Media* (81)
-2. Culture.Media.Music (66)
-3. Culture.Internet_culture (54)
-4. Culture.Media.Video_Games (44)
-5. Culture.Sports (19)
+### Top 20 Article Topics
+| Topic | Count |
+|-------|-------|
+| Culture.Media.Media* | 81 |
+| Culture.Media.Music | 66 |
+| Culture.Internet_culture | 54 |
+| Culture.Media.Video_Games | 44 |
+| Culture.Sports | 19 |
+| Culture.Biography.Biography* | 18 |
+| Culture.Literature | 13 |
+| STEM.STEM* | 9 |
+| Geography.Regions.Americas.North_America | 8 |
+| Culture.Visual_arts.Comics_and_Anime | 7 |
+| Culture.Visual_arts.Visual_arts* | 5 |
+| Geography.Regions.Europe.Europe* | 5 |
+| Geography.Regions.Asia.East_Asia | 5 |
+| Geography.Regions.Asia.Southeast_Asia | 4 |
+| Geography.Regions.Oceania | 4 |
+| History_and_Society.Politics_and_government | 3 |
+| Culture.Media.Television | 3 |
+| STEM.Biology | 3 |
+| Geography.Regions.Asia.West_Asia | 2 |
+| Culture.Philosophy_and_religion | 2 |
 
 ### Template Errors Found
 54 instances of bullet list syntax (`*`) instead of proper parameters
