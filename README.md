@@ -4,6 +4,10 @@ A Python tool for analyzing Wikipedia articles that use the Refideas template to
 
 ## What is Template:Refideas?
 
+**[Template:Refideas](https://en.wikipedia.org/wiki/Template:Refideas)**  
+**Used on:** ~29,000 Wikipedia talk pages  
+**Purpose:** Suggest reference sources that editors could use to improve articles
+
 Template:Refideas (also known as Refidea, RI, Suggested Sources, and 8 other aliases) is a Wikipedia template placed on article **talk pages** (the discussion pages associated with articles). Its purpose is to suggest reference sources that editors could use to improve the article.
 
 When an editor adds `{{Refideas}}` to a talk page, they can list:
@@ -16,6 +20,31 @@ When an editor adds `{{Refideas}}` to a talk page, they can list:
 - And more
 
 This template helps coordinate research efforts by suggesting where to find reliable sources. The template is used on approximately **29,000 Wikipedia talk pages** across all topics—from music and video games to sports, biography, and science.
+
+### What Does It Look Like?
+
+When placed on a talk page, the template renders like this:
+
+```
+📚 The following reference(s) may be useful when improving this article in the future:
+
+• [News article]. Example.com.
+• [Another news article]. Example.com.
+```
+
+### Example Usage
+
+On a talk page, an editor might add:
+
+```wiki
+{{Refideas
+|1=https://www.example.com/article News article
+|2=https://www.example.com/journal Academic paper about the topic
+|f1=https://archive.org/details/public-domain-book Public domain book
+}}
+```
+
+This produces a formatted box listing the suggested references for improving the article.
 
 ## Overview
 
