@@ -146,6 +146,36 @@ Template errors found: 54
   Culture.Philosophy_and_religion                :     2
 ```
 
+## Developer Notes
+
+This tool was "vibe coded" using OpenCode with the MiniMax M2.5 Free model. The development process evolved through two main modes:
+
+### Plan Mode
+- The user (a Wikipedia expert) described the nature of the Refideas template and its approximately 29,000 uses
+- Together, we formed a strategy to understand how it's used and what sample size would be needed to build a statistically meaningful profile
+- Discussed desired output format: per-article reports, aggregated statistics, reference type distribution, domain analysis, and article topic classification
+
+### Build Mode
+We prototyped and tested several approaches, hitting various roadblocks:
+
+1. **Initial Parsing Issues** - First attempts using regex to parse wikitext failed to handle complex nested templates. The user recommended **mwparserfromhell**, which proved essential for reliable parsing.
+
+2. **Topic Classification** - The user suggested using the **Lift Wing API** for article topic classification, which provides useful categorical data (Culture.Media.Music, STEM.Biology, etc.).
+
+3. **Template Variants** - The template appeared under many names. The user directed us to Wikipedia's **Special:WhatLinksHere** page, which revealed all 11 aliases (Refideas, Refidea, RI, Suggested sources, Ref ideas, Source ideas, Potential sources, Possible sources, Suggested refs, Refideas-nonotice, Refsuggestion).
+
+4. **Parameter Format Diversity** - Users enter references in many ways: numbered parameters (|1=, |2=), URLs directly, citation templates ({{cite journal}}), bullet list syntax, and more. Each required different handling.
+
+5. **API Throttling** - Wikipedia enforces strict rate limits. We implemented retry logic with exponential backoff, added delays between calls, and discovered that sample sizes of ~100-380 work reliably while 400+ may timeout.
+
+6. **Report Refinement** - Added per-article detail reports, error detection for malformed templates (e.g., bullet list syntax instead of proper parameters), and timestamped output files to prevent overwriting previous runs.
+
+### Key Design Decisions
+- Random sampling approach (rather than full dataset) to balance statistical validity with API constraints
+- Cache the ~28K page list to avoid repeated 5-minute fetches on subsequent runs
+- 12-category reference classification system based on domain patterns
+- Include template error detection as a "linting" feature
+
 ## Files
 
 - `refideas_analyzer.py` - Main analysis script
