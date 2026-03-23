@@ -2,6 +2,21 @@
 
 A Python tool for analyzing Wikipedia articles that use the Refideas template to understand what types of reference sources are suggested for improving articles.
 
+## What is Template:Refideas?
+
+Template:Refideas (also known as Refidea, RI, Suggested Sources, and 8 other aliases) is a Wikipedia template placed on article **talk pages** (the discussion pages associated with articles). Its purpose is to suggest reference sources that editors could use to improve the article.
+
+When an editor adds `{{Refideas}}` to a talk page, they can list:
+- URLs to useful articles or websites
+- Links to archived copies of lost content
+- Book references
+- Academic papers
+- News articles
+- Citation templates
+- And more
+
+This template helps coordinate research efforts by suggesting where to find reliable sources. The template is used on approximately **29,000 Wikipedia talk pages** across all topics—from music and video games to sports, biography, and science.
+
 ## Overview
 
 Refideas Analyzer fetches a random sample of Wikipedia talk pages that use Template:Refideas (and its 11 aliases), extracts the reference suggestions, classifies them by type (URL, archive, citation template, news, etc.), and produces detailed reports.
@@ -79,20 +94,56 @@ Template errors found: 54
   archive               :   362 ( 25.9%)
   citation_template    :   218 ( 15.6%)
   news_organization   :    25 (  1.8%)
+  other                :    20 (  1.4%)
+  book                 :    14 (  1.0%)
+  social_media         :    13 (  0.9%)
+  wiki_article         :    13 (  0.9%)
+  academic_journal     :     5 (  0.4%)
+  government           :     1 (  0.1%)
 
---- Top 5 Domains ---
-  punknews.org         :    47
-  allmusic.com         :    28
-  thegazette.news     :    20
-  articles.mcall.com  :    18
-  altpress.com         :    16
+--- Top 20 Domains (from URLs) ---
+  punknews.org               :    47   (music/punk rock news)
+  allmusic.com              :    28   (music reviews)
+  thegazette.news           :    20   (newspaper)
+  articles.mcall.com        :    18   (Allentown Morning Call)
+  altpress.com               :    16   (alternative press)
+  mmegi.bw                  :    14   (Botswana newspaper)
+  mtv.com                   :    11   (music/entertainment)
+  books.google.co.uk        :    10   (Google Books UK)
+  polygon.com               :     9   (gaming)
+  sundaystandard.info       :     9   (Botswana newspaper)
+  ign.com                   :     8   (gaming)
+  sportskeeda.com           :     8   (sports)
+  exclaim.ca                :     7   (Canadian music)
+  timeextension.com        :     7   (retro gaming)
+  laut.de                   :     7   (German music)
+  ftbl.com.au               :     7   (Australian football)
+  snl24.com                 :     7   (news)
+  newspapers.com            :     6   (newspaper archives)
+  gamespot.com              :     6   (gaming)
+  kotaku.com                :     6   (gaming)
 
---- Top 5 Topics ---
-  Culture.Media.Media*        :    81
-  Culture.Media.Music         :    66
-  Culture.Internet_culture   :    54
-  Culture.Media.Video_games  :    44
-  Culture.Sports              :    19
+--- Top 20 Article Topics ---
+  Culture.Media.Media*            :    81
+  Culture.Media.Music              :    66
+  Culture.Internet_culture         :    54
+  Culture.Media.Video_Games        :    44
+  Culture.Sports                   :    19
+  Culture.Biography.Biography*     :    18
+  Culture.Literature               :    13
+  STEM.STEM*                       :     9
+  Geography.Regions.Americas.North_America:     8
+  Culture.Visual_arts.Comics_and_Anime         :     7
+  Culture.Visual_arts.Visual_arts*             :     5
+  Geography.Regions.Europe.Europe*              :     5
+  Geography.Regions.Asia.East_Asia              :     5
+  Geography.Regions.Asia.Southeast_Asia          :     4
+  Geography.Regions.Oceania                      :     4
+  History_and_Society.Politics_and_government     :     3
+  Culture.Media.Television                       :     3
+  STEM.Biology                                   :     3
+  Geography.Regions.Asia.West_Asia               :     2
+  Culture.Philosophy_and_religion                :     2
 ```
 
 ## Files
